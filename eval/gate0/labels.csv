@@ -1,0 +1,91 @@
+id,check,repo,label,reason
+1,COOLDOWN-install,repo-01,wrong,"npx runs a tool the repo already has, and npx obeys the npmrc setting"
+2,COOLDOWN-install,repo-02,real,"publish job installs the newest npm globally, which ignores every project cooldown"
+3,COOLDOWN-install,repo-03,wrong,cooldown key is not one we have shown its package manager reads
+4,COOLDOWN-install,repo-04,wrong,already passes --min-release-age on the command
+5,COOLDOWN-install,repo-05,real,"publish job installs the newest npm globally, which ignores every project cooldown"
+6,COOLDOWN-install,repo-06,real,"publish job installs the newest npm globally, which ignores every project cooldown"
+7,COOLDOWN-install,repo-07,wrong,npx obeys the npmrc setting on the npm this job uses
+8,COOLDOWN-install,repo-08,real,"publish job installs the newest npm globally, which ignores every project cooldown"
+9,COOLDOWN-install,repo-09,wrong,npx obeys the npmrc setting unless the runner has an old npm
+10,COOLDOWN-install,repo-10,wrong,tool is a local dependency under another package name
+11,COOLDOWN-install,repo-11,wrong,"cooldown is set to 0, so there is no control"
+12,COOLDOWN-install,repo-12,real,"publish job installs the newest npm globally, which ignores every project cooldown"
+13,COOLDOWN-install,repo-13,real,"publish job installs the newest npm globally, which ignores every project cooldown"
+14,COOLDOWN-install,repo-14,wrong,npx obeys the npmrc setting unless the runner has an old npm
+15,COOLDOWN-install,repo-15,real,"publish job installs the newest npm globally, which ignores every project cooldown"
+16,COOLDOWN-install,repo-16,real,"publish job installs the newest npm globally, which ignores every project cooldown"
+17,COOLDOWN-install,repo-17,real,"npx runs an undeclared release tool with contents write, outside a pnpm cooldown"
+18,COOLDOWN-install,repo-18,wrong,tool is a local dependency under another package name
+19,COOLDOWN-install,repo-19,real,"publish job installs the newest npm globally, which ignores every project cooldown"
+20,COOLDOWN-install,repo-20,real,"publish job installs the newest npm globally, which ignores every project cooldown"
+21,COOLDOWN-install,repo-21,wrong,"cooldown is set to 0, so there is no control"
+22,COOLDOWN-install,repo-22,intentional,explicitly asks for the canary tag
+23,COOLDOWN-install,repo-23,real,"publish job installs the newest npm globally, which ignores every project cooldown"
+24,COOLDOWN-install,repo-24,real,installs the newest corepack globally in a job with secrets and id-token
+25,COOLDOWN-install,repo-25,real,"publish job installs the newest npm globally, which ignores every project cooldown"
+26,COOLDOWN-install,repo-26,real,"publish job installs the newest npm globally, which ignores every project cooldown"
+27,COOLDOWN-install,repo-27,wrong,pnpm dlx reads the workspace cooldown
+28,COOLDOWN-install,repo-28,real,"publish job installs the newest npm globally, which ignores every project cooldown"
+29,COOLDOWN-install,repo-29,real,"publish job installs the newest npm globally, which ignores every project cooldown"
+30,COOLDOWN-install,repo-30,real,"publish job installs the newest npm globally, which ignores every project cooldown"
+31,COOLDOWN-install,repo-31,real,"publish job installs the newest npm globally, which ignores every project cooldown"
+32,COOLDOWN-install,repo-32,real,"publish job installs the newest npm globally, which ignores every project cooldown"
+33,COOLDOWN-install,repo-33,real,"publish job installs the newest npm globally, which ignores every project cooldown"
+34,COOLDOWN-install,repo-34,intentional,limited to one minor version on purpose
+35,COOLDOWN-exempt,repo-35,real,"libraries from several outside owners exempted for good, next to one entry with an expiry note"
+36,COOLDOWN-exempt,repo-36,intentional,a named vendor tool exempted on purpose
+37,COOLDOWN-exempt,repo-37,intentional,partner and sister packages exempted on purpose
+38,COOLDOWN-exempt,repo-38,wrong,exempted scope belongs to the same people under another name
+39,COOLDOWN-exempt,repo-39,intentional,a named vendor tool exempted on purpose
+40,COOLDOWN-exempt,repo-40,wrong,exempted scope belongs to the same people under another name
+41,COOLDOWN-exempt,repo-41,wrong,exempted scope belongs to the same people under another name
+42,COOLDOWN-exempt,repo-42,intentional,a named vendor tool exempted on purpose
+43,COOLDOWN-exempt,repo-43,wrong,exempted scope belongs to the same people under another name
+44,COOLDOWN-exempt,repo-44,wrong,exempted scope belongs to the same people under another name
+45,COOLDOWN-exempt,repo-17,wrong,exempted scope belongs to the same people under another name
+46,COOLDOWN-exempt,repo-45,intentional,a named vendor tool exempted on purpose
+47,COOLDOWN-exempt,repo-46,intentional,nightly package exempted on purpose
+48,COOLDOWN-exempt,repo-47,wrong,exempted scope belongs to the same people under another name
+49,RELEASE,repo-48,wrong,limited to main by an if
+50,RELEASE,repo-49,wrong,only version tags produce an image tag
+51,RELEASE,repo-38,intentional,creates a draft that a person must publish
+52,RELEASE,repo-50,real,"any branch can publish the release artefact by hand, and nothing waits for the tests CI runs"
+53,RELEASE,repo-51,real,"any branch can publish the release artefact by hand, and nothing waits for the tests CI runs"
+54,RELEASE,repo-52,wrong,"no test run found in CI, so no control"
+55,RELEASE,repo-53,wrong,needs a reusable workflow that runs the tests
+56,RELEASE,repo-54,wrong,"no test run found in CI, so no control"
+57,RELEASE,repo-54,wrong,"no test run found in CI, so no control"
+58,RELEASE,repo-54,wrong,"no test run found in CI, so no control"
+59,RELEASE,repo-55,wrong,nightly build of a fixed branch
+60,RELEASE,repo-56,wrong,internal build image
+61,RELEASE,repo-57,wrong,a manual run only tags the image with the branch name
+62,RELEASE,repo-58,wrong,latest is limited to the default branch
+63,RELEASE,repo-59,wrong,"base image, not the product"
+64,RELEASE,repo-59,real,"any branch can publish the release artefact by hand, and nothing waits for the tests CI runs"
+65,RELEASE,repo-60,intentional,rebuilds an existing release tag
+66,RELEASE,repo-61,wrong,needs a reusable workflow that checks the build
+67,RELEASE,repo-62,real,"any branch can publish the release artefact by hand, and nothing waits for the tests CI runs"
+68,RELEASE,repo-63,intentional,"draft release, dry run by default"
+69,RELEASE,repo-63,real,"any branch can publish the release artefact by hand, and nothing waits for the tests CI runs"
+70,RELEASE,repo-63,real,"any branch can publish the release artefact by hand, and nothing waits for the tests CI runs"
+71,RELEASE,repo-63,real,"any branch can publish the release artefact by hand, and nothing waits for the tests CI runs"
+72,RELEASE,repo-63,real,"any branch can publish the release artefact by hand, and nothing waits for the tests CI runs"
+73,SKIP,repo-48,wrong,"force only skips a ""nothing changed"" comparison"
+74,SKIP,repo-02,intentional,override requires a written reason that is printed in the release
+75,SKIP,repo-64,intentional,documented override for emergencies or already-tested builds
+76,SKIP,repo-65,intentional,documented override for emergencies or already-tested builds
+77,SKIP,repo-66,intentional,description says it publishes untested wheels
+78,SKIP,repo-67,intentional,documented override for emergencies or already-tested builds
+79,SKIP,repo-68,intentional,documented override for emergencies or already-tested builds
+80,SKIP,repo-69,intentional,limited to repository admins by a script
+81,SKIP,repo-70,wrong,"the calling workflow runs its own gate, and it deploys docs"
+82,SKIP,repo-71,wrong,only works for snapshots
+83,SKIP,repo-72,real,"input turns off tests before publishing, with no stated reason"
+84,SKIP,repo-73,intentional,documented override for emergencies or already-tested builds
+85,SKIP,repo-74,real,"input turns off tests before publishing, with no stated reason"
+86,SKIP,repo-75,intentional,documented override for emergencies or already-tested builds
+87,SKIP,repo-76,intentional,documented override for emergencies or already-tested builds
+88,SKIP,repo-77,wrong,"set by a planning job, not by a person"
+89,SKIP,repo-78,wrong,deploys a preview
+90,SKIP,repo-79,wrong,deploys the development environment

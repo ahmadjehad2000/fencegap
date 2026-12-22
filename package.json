@@ -1,0 +1,20 @@
+{
+  "name": "fencegap",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Find the ways around the security controls you already have.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "demo": "node facts/demo.mjs",
+    "facts:tools": "node facts/tools.mjs",
+    "facts:run": "node facts/run.mjs",
+    "facts:table": "node facts/table.mjs",
+    "facts:test": "node --test facts/*.test.mjs",
+    "facts:merge": "node facts/merge.mjs"
+  },
+  "repository": "github:ahmadjehad2000/fencegap"
+}

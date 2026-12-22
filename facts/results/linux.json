@@ -1,0 +1,7652 @@
+[
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "local",
+  "control": "none",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "local",
+  "control": "npm",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "local",
+  "control": "yarn",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "local",
+  "control": "bun",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "local",
+  "control": "none",
+  "args": "install fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "global",
+  "control": "none",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "global",
+  "control": "npm",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "global",
+  "control": "pnpm",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "global",
+  "control": "yarn",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "global",
+  "control": "bun",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "global",
+  "control": "none",
+  "args": "install -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "run",
+  "control": "none",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "run",
+  "control": "npm",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "run",
+  "control": "pnpm",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "run",
+  "control": "yarn",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "run",
+  "control": "bun",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "run",
+  "control": "none",
+  "args": "npx --yes fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "local",
+  "control": "none",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "local",
+  "control": "npm",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "local",
+  "control": "yarn",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "local",
+  "control": "bun",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "local",
+  "control": "none",
+  "args": "install fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "none",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "npm",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "pnpm",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "yarn",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "bun",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "none",
+  "args": "install -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "run",
+  "control": "none",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "run",
+  "control": "npm",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "run",
+  "control": "pnpm",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "run",
+  "control": "yarn",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "run",
+  "control": "bun",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "run",
+  "control": "none",
+  "args": "npx --yes fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "local",
+  "control": "none",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "local",
+  "control": "npm",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "local",
+  "control": "yarn",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "local",
+  "control": "bun",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "local",
+  "control": "none",
+  "args": "install fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "global",
+  "control": "none",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "global",
+  "control": "npm",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "global",
+  "control": "pnpm",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "global",
+  "control": "yarn",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "global",
+  "control": "bun",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "global",
+  "control": "none",
+  "args": "install -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "run",
+  "control": "none",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "run",
+  "control": "npm",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "run",
+  "control": "pnpm",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "run",
+  "control": "yarn",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "run",
+  "control": "bun",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "run",
+  "control": "none",
+  "args": "npx --yes fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "local",
+  "control": "none",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "local",
+  "control": "npm",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "local",
+  "control": "yarn",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "local",
+  "control": "bun",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "local",
+  "control": "none",
+  "args": "install fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "none",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "npm",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "pnpm",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "yarn",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "bun",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "none",
+  "args": "install -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "run",
+  "control": "none",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "run",
+  "control": "npm",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "run",
+  "control": "pnpm",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "run",
+  "control": "yarn",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "run",
+  "control": "bun",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "run",
+  "control": "none",
+  "args": "npx --yes fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "local",
+  "control": "none",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "local",
+  "control": "npm",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "local",
+  "control": "yarn",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "local",
+  "control": "bun",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "local",
+  "control": "none",
+  "args": "install fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "none",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "npm",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "pnpm",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "yarn",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "bun",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "none",
+  "args": "install -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "run",
+  "control": "none",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "run",
+  "control": "npm",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "run",
+  "control": "pnpm",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "run",
+  "control": "yarn",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "run",
+  "control": "bun",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "run",
+  "control": "none",
+  "args": "npx --yes fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "local",
+  "control": "none",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "local",
+  "control": "npm",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "local",
+  "control": "yarn",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "local",
+  "control": "bun",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "local",
+  "control": "none",
+  "args": "install fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "none",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "npm",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "pnpm",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "yarn",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "bun",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "none",
+  "args": "install -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "run",
+  "control": "none",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "run",
+  "control": "npm",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "run",
+  "control": "pnpm",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "run",
+  "control": "yarn",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "run",
+  "control": "bun",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "run",
+  "control": "none",
+  "args": "npx --yes fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "local",
+  "control": "npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "local",
+  "control": "yarn",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "local",
+  "control": "bun",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "global",
+  "control": "npm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "global",
+  "control": "pnpm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "global",
+  "control": "yarn",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "global",
+  "control": "bun",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "run",
+  "control": "none",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "run",
+  "control": "npm",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "run",
+  "control": "pnpm",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "run",
+  "control": "yarn",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "run",
+  "control": "bun",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "run",
+  "control": "none",
+  "args": "dlx fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "local",
+  "control": "npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "local",
+  "control": "yarn",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "local",
+  "control": "bun",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "global",
+  "control": "npm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "global",
+  "control": "pnpm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "global",
+  "control": "yarn",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "global",
+  "control": "bun",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "run",
+  "control": "none",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "run",
+  "control": "npm",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "run",
+  "control": "pnpm",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "run",
+  "control": "yarn",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "run",
+  "control": "bun",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "run",
+  "control": "none",
+  "args": "dlx fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "local",
+  "control": "npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "local",
+  "control": "yarn",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "local",
+  "control": "bun",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "global",
+  "control": "npm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "global",
+  "control": "pnpm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "global",
+  "control": "yarn",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "global",
+  "control": "bun",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "run",
+  "control": "none",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "run",
+  "control": "npm",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "run",
+  "control": "pnpm",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "run",
+  "control": "yarn",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "run",
+  "control": "bun",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "run",
+  "control": "none",
+  "args": "dlx fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "local",
+  "control": "npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "local",
+  "control": "yarn",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "local",
+  "control": "bun",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "exact",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "global",
+  "control": "npm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "global",
+  "control": "pnpm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "global",
+  "control": "yarn",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "global",
+  "control": "bun",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "exact",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "run",
+  "control": "none",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": "fg-probe@1.5.0",
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "run",
+  "control": "npm",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": "fg-probe@1.5.0",
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "run",
+  "control": "pnpm",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "run",
+  "control": "yarn",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": "fg-probe@1.5.0",
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "run",
+  "control": "bun",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": "fg-probe@1.5.0",
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "exact",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "run",
+  "control": "none",
+  "args": "dlx fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "local",
+  "control": "npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "local",
+  "control": "yarn",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "local",
+  "control": "bun",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "exact",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "global",
+  "control": "npm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "global",
+  "control": "pnpm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "global",
+  "control": "yarn",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "global",
+  "control": "bun",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "exact",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "run",
+  "control": "none",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": "fg-probe@1.5.0",
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "run",
+  "control": "npm",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": "fg-probe@1.5.0",
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "run",
+  "control": "pnpm",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "run",
+  "control": "yarn",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": "fg-probe@1.5.0",
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "run",
+  "control": "bun",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": "fg-probe@1.5.0",
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "exact",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "run",
+  "control": "none",
+  "args": "dlx fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "local",
+  "control": "npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "local",
+  "control": "yarn",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "local",
+  "control": "bun",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "exact",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "global",
+  "control": "npm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "global",
+  "control": "pnpm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "global",
+  "control": "yarn",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "global",
+  "control": "bun",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "exact",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "run",
+  "control": "none",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": "fg-probe@1.5.0",
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "run",
+  "control": "npm",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": "fg-probe@1.5.0",
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "run",
+  "control": "pnpm",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "run",
+  "control": "yarn",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": "fg-probe@1.5.0",
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "run",
+  "control": "bun",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": "fg-probe@1.5.0",
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "exact",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "run",
+  "control": "none",
+  "args": "dlx fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "1.22.22",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "1.22.22",
+  "kind": "local",
+  "control": "npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "1.22.22",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "1.22.22",
+  "kind": "local",
+  "control": "yarn",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "1.22.22",
+  "kind": "local",
+  "control": "bun",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "yarn",
+  "version": "1.22.22",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "1.22.22",
+  "kind": "global",
+  "control": "none",
+  "args": "global add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "1.22.22",
+  "kind": "global",
+  "control": "npm",
+  "args": "global add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "1.22.22",
+  "kind": "global",
+  "control": "pnpm",
+  "args": "global add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "1.22.22",
+  "kind": "global",
+  "control": "yarn",
+  "args": "global add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "1.22.22",
+  "kind": "global",
+  "control": "bun",
+  "args": "global add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "yarn",
+  "version": "1.22.22",
+  "kind": "global",
+  "control": "none",
+  "args": "global add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.9.4",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.9.4",
+  "kind": "local",
+  "control": "npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.9.4",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.9.4",
+  "kind": "local",
+  "control": "yarn",
+  "args": "add fg-probe",
+  "exit": 1,
+  "fetched": [],
+  "ran": null,
+  "outcome": "REFUSED",
+  "tail": "Usage Error: Unrecognized or legacy configuration settings found: npmMinimalAgeGate - run \"yarn config\" to see the list of settings supported in Yarn (in <dir>/home/.yarnrc.yml, <dir>/project/.yarnrc.yml)\n\n$ yarn add [--json] [-F,--fixed] [-E,--exact] [-T,--tilde] [-C,--caret] [-D,--dev] [-P,--peer] [-O,--optional] [--prefer-dev] [-i,--interactive] [--cached] [--mode #0] ..."
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.9.4",
+  "kind": "local",
+  "control": "bun",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "yarn",
+  "version": "4.9.4",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.9.4",
+  "kind": "run",
+  "control": "none",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.9.4",
+  "kind": "run",
+  "control": "npm",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.9.4",
+  "kind": "run",
+  "control": "pnpm",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.9.4",
+  "kind": "run",
+  "control": "yarn",
+  "args": "dlx fg-probe",
+  "exit": 1,
+  "fetched": [],
+  "ran": null,
+  "outcome": "REFUSED",
+  "tail": "Usage Error: Unrecognized or legacy configuration settings found: npmMinimalAgeGate - run \"yarn config\" to see the list of settings supported in Yarn (in <dir>/home/.yarnrc.yml, <dir>/tmp/xfs-b40f0165/dlx-4486/.yarnrc.yml)\n\n$ yarn add [--json] [-F,--fixed] [-E,--exact] [-T,--tilde] [-C,--caret] [-D,--dev] [-P,--peer] [-O,--optional] [--prefer-dev] [-i,--interactive] [--cached] [--mode #0] ..."
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.9.4",
+  "kind": "run",
+  "control": "bun",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "yarn",
+  "version": "4.9.4",
+  "kind": "run",
+  "control": "none",
+  "args": "dlx fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.12.0",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.12.0",
+  "kind": "local",
+  "control": "npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.12.0",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.12.0",
+  "kind": "local",
+  "control": "yarn",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.12.0",
+  "kind": "local",
+  "control": "bun",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "yarn",
+  "version": "4.12.0",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.12.0",
+  "kind": "run",
+  "control": "none",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.12.0",
+  "kind": "run",
+  "control": "npm",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.12.0",
+  "kind": "run",
+  "control": "pnpm",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.12.0",
+  "kind": "run",
+  "control": "yarn",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.12.0",
+  "kind": "run",
+  "control": "bun",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "yarn",
+  "version": "4.12.0",
+  "kind": "run",
+  "control": "none",
+  "args": "dlx fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.19.0",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.19.0",
+  "kind": "local",
+  "control": "npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.19.0",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.19.0",
+  "kind": "local",
+  "control": "yarn",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.19.0",
+  "kind": "local",
+  "control": "bun",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "exact",
+  "tool": "yarn",
+  "version": "4.19.0",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.19.0",
+  "kind": "run",
+  "control": "none",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": "fg-probe@1.5.0",
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.19.0",
+  "kind": "run",
+  "control": "npm",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": "fg-probe@1.5.0",
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.19.0",
+  "kind": "run",
+  "control": "pnpm",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": "fg-probe@1.5.0",
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.19.0",
+  "kind": "run",
+  "control": "yarn",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "yarn",
+  "version": "4.19.0",
+  "kind": "run",
+  "control": "bun",
+  "args": "dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": "fg-probe@1.5.0",
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "exact",
+  "tool": "yarn",
+  "version": "4.19.0",
+  "kind": "run",
+  "control": "none",
+  "args": "dlx fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "local",
+  "control": "npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "local",
+  "control": "yarn",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "local",
+  "control": "bun",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "global",
+  "control": "npm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "global",
+  "control": "pnpm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "global",
+  "control": "yarn",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "global",
+  "control": "bun",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "run",
+  "control": "none",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "run",
+  "control": "npm",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "run",
+  "control": "pnpm",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "run",
+  "control": "yarn",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "run",
+  "control": "bun",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "run",
+  "control": "none",
+  "args": "x fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "local",
+  "control": "npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "local",
+  "control": "yarn",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "local",
+  "control": "bun",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "exact",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "global",
+  "control": "npm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "global",
+  "control": "pnpm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "global",
+  "control": "yarn",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "global",
+  "control": "bun",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "run",
+  "control": "none",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "run",
+  "control": "npm",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "run",
+  "control": "pnpm",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "run",
+  "control": "yarn",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "run",
+  "control": "bun",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "run",
+  "control": "none",
+  "args": "x fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "local",
+  "control": "npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "local",
+  "control": "yarn",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "local",
+  "control": "bun",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "exact",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "global",
+  "control": "npm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "global",
+  "control": "pnpm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "global",
+  "control": "yarn",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "global",
+  "control": "bun",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "run",
+  "control": "none",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "run",
+  "control": "npm",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "run",
+  "control": "pnpm",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "run",
+  "control": "yarn",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "run",
+  "control": "bun",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "run",
+  "control": "none",
+  "args": "x fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "local",
+  "control": "npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "local",
+  "control": "yarn",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "local",
+  "control": "bun",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "exact",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "local",
+  "control": "none",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "global",
+  "control": "npm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "global",
+  "control": "pnpm",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "global",
+  "control": "yarn",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "global",
+  "control": "bun",
+  "args": "add -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "global",
+  "control": "none",
+  "args": "add -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "run",
+  "control": "none",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "run",
+  "control": "npm",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "run",
+  "control": "pnpm",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "run",
+  "control": "yarn",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "matrix",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "run",
+  "control": "bun",
+  "args": "x fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exact",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "run",
+  "control": "none",
+  "args": "x fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "unit",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "local",
+  "control": "0.02",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "flag",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "global",
+  "control": "flag",
+  "args": "install -g --min-release-age=7 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "flag",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "run",
+  "control": "flag",
+  "args": "npx --yes --min-release-age=7 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "env",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "global",
+  "control": "env",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "env",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "run",
+  "control": "env",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exempt-parent",
+  "tool": "npm",
+  "version": "9.6.7",
+  "kind": "local",
+  "control": "npm",
+  "args": "install fg-parent",
+  "exit": 0,
+  "fetched": [
+   "fg-child@2.0.0",
+   "fg-parent@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "MANY"
+ },
+ {
+  "group": "unit",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "local",
+  "control": "0.02",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "flag",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "flag",
+  "args": "install -g --min-release-age=7 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "flag",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "run",
+  "control": "flag",
+  "args": "npx --yes --min-release-age=7 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "env",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "env",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "env",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "run",
+  "control": "env",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exempt-parent",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "local",
+  "control": "npm",
+  "args": "install fg-parent",
+  "exit": 0,
+  "fetched": [
+   "fg-child@2.0.0",
+   "fg-parent@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "MANY"
+ },
+ {
+  "group": "unit",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "local",
+  "control": "0.02",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "flag",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "global",
+  "control": "flag",
+  "args": "install -g --min-release-age=7 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "flag",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "run",
+  "control": "flag",
+  "args": "npx --yes --min-release-age=7 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "env",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "global",
+  "control": "env",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "env",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "run",
+  "control": "env",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exempt-parent",
+  "tool": "npm",
+  "version": "11.9.0",
+  "kind": "local",
+  "control": "npm",
+  "args": "install fg-parent",
+  "exit": 0,
+  "fetched": [
+   "fg-child@2.0.0",
+   "fg-parent@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "MANY"
+ },
+ {
+  "group": "unit",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "local",
+  "control": "0.02",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "flag",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "flag",
+  "args": "install -g --min-release-age=7 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "flag",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "run",
+  "control": "flag",
+  "args": "npx --yes --min-release-age=7 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "env",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "env",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "env",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "run",
+  "control": "env",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "exempt-parent",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "local",
+  "control": "npm",
+  "args": "install fg-parent",
+  "exit": 0,
+  "fetched": [
+   "fg-child@1.0.0",
+   "fg-parent@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "MANY"
+ },
+ {
+  "group": "unit",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "local",
+  "control": "0.02",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "flag",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "flag",
+  "args": "install -g --min-release-age=7 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "flag",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "run",
+  "control": "flag",
+  "args": "npx --yes --min-release-age=7 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "env",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "env",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "env",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "run",
+  "control": "env",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "exempt-parent",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "local",
+  "control": "npm",
+  "args": "install fg-parent",
+  "exit": 1,
+  "fetched": [],
+  "ran": null,
+  "outcome": "REFUSED",
+  "tail": "npm warn Unknown user config \"ignore-workspace-root-check\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm error code ETARGET\nnpm error notarget No matching version found for fg-child@^2.0.0 with a date before 12/15/2026, 10:51:17 PM.\nnpm error notarget In most cases you or one of your dependencies are requesting a package version that doesn't exist.\nnpm error A complete log of this run can be found in: <dir>/cache/_logs/2026-12-22T22_51_17_234Z-debug-0.log"
+ },
+ {
+  "group": "unit",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "local",
+  "control": "0.02",
+  "args": "install fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "flag",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "flag",
+  "args": "install -g --min-release-age=7 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "flag",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "run",
+  "control": "flag",
+  "args": "npx --yes --min-release-age=7 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "env",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "env",
+  "args": "install -g fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "env",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "run",
+  "control": "env",
+  "args": "npx --yes fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "exempt-parent",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "local",
+  "control": "npm",
+  "args": "install fg-parent",
+  "exit": 1,
+  "fetched": [],
+  "ran": null,
+  "outcome": "REFUSED",
+  "tail": "npm warn Unknown user config \"ignore-workspace-root-check\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm error code ETARGET\nnpm error notarget No matching version found for fg-child@^2.0.0 with a date before 12/15/2026, 10:51:18 PM.\nnpm error notarget In most cases you or one of your dependencies are requesting a package version that doesn't exist.\nnpm error A complete log of this run can be found in: <dir>/cache/_logs/2026-12-22T22_51_18_649Z-debug-0.log"
+ },
+ {
+  "group": "unit",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "local",
+  "control": "7",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exempt",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exempt-parent",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-parent",
+  "exit": 0,
+  "fetched": [
+   "fg-child@2.0.0",
+   "fg-parent@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "MANY"
+ },
+ {
+  "group": "both-files",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "local",
+  "control": "pnpm+npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "npmrc-only",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "install",
+  "control": "npm",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "flag",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "global",
+  "control": "flag",
+  "args": "add -g --config.minimumReleaseAge=10080 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "flag",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "run",
+  "control": "flag",
+  "args": "--config.minimumReleaseAge=10080 dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "unit",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "local",
+  "control": "7",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exempt",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exempt-parent",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-parent",
+  "exit": 0,
+  "fetched": [
+   "fg-child@2.0.0",
+   "fg-parent@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "MANY"
+ },
+ {
+  "group": "both-files",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "local",
+  "control": "pnpm+npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "npmrc-only",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "install",
+  "control": "npm",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "flag",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "global",
+  "control": "flag",
+  "args": "add -g --config.minimumReleaseAge=10080 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "flag",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "run",
+  "control": "flag",
+  "args": "--config.minimumReleaseAge=10080 dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": "fg-probe@2.0.0",
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "unit",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "local",
+  "control": "7",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exempt",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exempt-parent",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-parent",
+  "exit": 1,
+  "fetched": [
+   "fg-parent@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "FAILED_AFTER_FETCH",
+  "tail": "Progress: resolved 1, reused 0, downloaded 0, added 0\n ERR_PNPM_NO_MATURE_MATCHING_VERSION  Version 2.0.0 (released 62 minutes ago) of fg-child does not meet the minimumReleaseAge constraint\n\nThis error happened while installing the dependencies of fg-parent@2.0.0\n\nThe latest release of fg-child is \"2.0.0\". Published at 12/22/2026 9:49:03 PM\n\nIf you need the full list of all 2 published versions run \"pnpm view fg-child versions\".\n\nIf you want to install the matched version ignoring the time it was published, you can add the package name to the minimumReleaseAgeExclude setting. Read more about it: https://pnpm.io/settings#minimumreleaseageexclude"
+ },
+ {
+  "group": "both-files",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "local",
+  "control": "pnpm+npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "npmrc-only",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "install",
+  "control": "npm",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "flag",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "global",
+  "control": "flag",
+  "args": "add -g --config.minimumReleaseAge=10080 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "flag",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "run",
+  "control": "flag",
+  "args": "--config.minimumReleaseAge=10080 dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "unit",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "local",
+  "control": "7",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exempt",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exempt-parent",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-parent",
+  "exit": 1,
+  "fetched": [
+   "fg-child@2.0.0",
+   "fg-parent@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "FAILED_AFTER_FETCH",
+  "tail": "Progress: resolved 1, reused 0, downloaded 0, added 0\nProgress: resolved 2, reused 0, downloaded 0, added 0\nProgress: resolved 2, reused 0, downloaded 1, added 0\n[ERR_PNPM_NO_MATURE_MATCHING_VERSION] 1 version does not meet the minimumReleaseAge constraint:\n  fg-child@2.0.0 was published at 2026-12-22T21:49:03.313Z, within the minimumReleaseAge cutoff (2026-12-15T22:51:33.324Z)"
+ },
+ {
+  "group": "both-files",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "local",
+  "control": "pnpm+npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "npmrc-only",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "install",
+  "control": "npm",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "flag",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "global",
+  "control": "flag",
+  "args": "add -g --config.minimumReleaseAge=10080 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "flag",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "run",
+  "control": "flag",
+  "args": "--config.minimumReleaseAge=10080 dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "unit",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "local",
+  "control": "7",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exempt",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exempt-parent",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-parent",
+  "exit": 1,
+  "fetched": [
+   "fg-parent@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "FAILED_AFTER_FETCH",
+  "tail": "Progress: resolved 0, reused 0, downloaded 1, added 0\nError: ERR_PNPM_NO_MATURE_MATCHING_VERSION\n\n  × adding a new package\n  ╰─▶ 1 version does not meet the minimumReleaseAge constraint:\n        fg-child@2.0.0 was published at 2026-12-22T21:49:03.313Z, within the\n      minimumReleaseAge cutoff (2026-12-15T22:51:29.206Z)\n  help: Run the install interactively to approve these picks, add them to\n        minimumReleaseAgeExclude in pnpm-workspace.yaml, or wait for the\n        packages to mature."
+ },
+ {
+  "group": "both-files",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "local",
+  "control": "pnpm+npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "npmrc-only",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "install",
+  "control": "npm",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "flag",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "global",
+  "control": "flag",
+  "args": "add -g --config.minimumReleaseAge=10080 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "flag",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "run",
+  "control": "flag",
+  "args": "--config.minimumReleaseAge=10080 dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "unit",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "local",
+  "control": "7",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exempt",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "exempt-parent",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "local",
+  "control": "pnpm",
+  "args": "add fg-parent",
+  "exit": 1,
+  "fetched": [
+   "fg-child@2.0.0",
+   "fg-parent@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "FAILED_AFTER_FETCH",
+  "tail": "Progress: resolved 0, reused 0, downloaded 1, added 0\nError: ERR_PNPM_NO_MATURE_MATCHING_VERSION\n\n  × adding a new package\n  ╰─▶ 1 version does not meet the minimumReleaseAge constraint:\n        fg-child@2.0.0 was published at 2026-12-22T21:49:03.313Z, within the minimumReleaseAge cutoff (2026-12-15T22:51:44.625Z)\n  help: Run the install interactively to approve these picks, add them to minimumReleaseAgeExclude in pnpm-workspace.yaml, or wait for the packages to mature (move referenceTime forward if it is set)."
+ },
+ {
+  "group": "both-files",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "local",
+  "control": "pnpm+npm",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "npmrc-only",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "install",
+  "control": "npm",
+  "args": "add fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "flag",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "global",
+  "control": "flag",
+  "args": "add -g --config.minimumReleaseAge=10080 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "flag",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "run",
+  "control": "flag",
+  "args": "--config.minimumReleaseAge=10080 dlx fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": "fg-probe@1.0.0",
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "unit",
+  "tool": "yarn",
+  "version": "4.9.4",
+  "kind": "local",
+  "control": "7d",
+  "args": "add fg-probe",
+  "exit": 1,
+  "fetched": [],
+  "ran": null,
+  "outcome": "REFUSED",
+  "tail": "Usage Error: Unrecognized or legacy configuration settings found: npmMinimalAgeGate - run \"yarn config\" to see the list of settings supported in Yarn (in <dir>/home/.yarnrc.yml, <dir>/project/.yarnrc.yml)\n\n$ yarn add [--json] [-F,--fixed] [-E,--exact] [-T,--tilde] [-C,--caret] [-D,--dev] [-P,--peer] [-O,--optional] [--prefer-dev] [-i,--interactive] [--cached] [--mode #0] ..."
+ },
+ {
+  "group": "unit",
+  "tool": "yarn",
+  "version": "4.9.4",
+  "kind": "local",
+  "control": "7",
+  "args": "add fg-probe",
+  "exit": 1,
+  "fetched": [],
+  "ran": null,
+  "outcome": "REFUSED",
+  "tail": "Usage Error: Unrecognized or legacy configuration settings found: npmMinimalAgeGate - run \"yarn config\" to see the list of settings supported in Yarn (in <dir>/home/.yarnrc.yml, <dir>/project/.yarnrc.yml)\n\n$ yarn add [--json] [-F,--fixed] [-E,--exact] [-T,--tilde] [-C,--caret] [-D,--dev] [-P,--peer] [-O,--optional] [--prefer-dev] [-i,--interactive] [--cached] [--mode #0] ..."
+ },
+ {
+  "group": "unit",
+  "tool": "yarn",
+  "version": "4.12.0",
+  "kind": "local",
+  "control": "7d",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "unit",
+  "tool": "yarn",
+  "version": "4.12.0",
+  "kind": "local",
+  "control": "7",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "unit",
+  "tool": "yarn",
+  "version": "4.19.0",
+  "kind": "local",
+  "control": "7d",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "unit",
+  "tool": "yarn",
+  "version": "4.19.0",
+  "kind": "local",
+  "control": "7",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "unit",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "local",
+  "control": "7",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "unit",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "local",
+  "control": "7",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "unit",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "local",
+  "control": "7",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "unit",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "local",
+  "control": "7",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "npmrc-key",
+  "tool": "pnpm",
+  "version": "9.15.9",
+  "kind": "local",
+  "control": "minimum-release-age",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "npmrc-key",
+  "tool": "pnpm",
+  "version": "10.15.1",
+  "kind": "local",
+  "control": "minimum-release-age",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "npmrc-key",
+  "tool": "pnpm",
+  "version": "10.34.10",
+  "kind": "local",
+  "control": "minimum-release-age",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "npmrc-key",
+  "tool": "pnpm",
+  "version": "11.28.10",
+  "kind": "local",
+  "control": "minimum-release-age",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "npmrc-key",
+  "tool": "pnpm",
+  "version": "12.17.0",
+  "kind": "local",
+  "control": "minimum-release-age",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "npmrc-key",
+  "tool": "pnpm",
+  "version": "12.30.1",
+  "kind": "local",
+  "control": "minimum-release-age",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "npmrc-key",
+  "tool": "bun",
+  "version": "1.2.22",
+  "kind": "local",
+  "control": "minimum-release-age",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "npmrc-key",
+  "tool": "bun",
+  "version": "1.3.3",
+  "kind": "local",
+  "control": "minimum-release-age",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "npmrc-key",
+  "tool": "bun",
+  "version": "1.4.5",
+  "kind": "local",
+  "control": "minimum-release-age",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "npmrc-key",
+  "tool": "bun",
+  "version": "1.5.0",
+  "kind": "local",
+  "control": "minimum-release-age",
+  "args": "add fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "latest",
+  "args": "install -g fg-probe@latest",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "latest+7",
+  "args": "install -g fg-probe@latest --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "latest+2",
+  "args": "install -g fg-probe@latest --min-release-age=2",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "major",
+  "args": "install -g fg-probe@1",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "major+7",
+  "args": "install -g fg-probe@1 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "range+7",
+  "args": "install -g fg-probe@^1.0.0 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "exact",
+  "args": "install -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "range",
+  "args": "install -g fg-probe@>=1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "latest+1",
+  "args": "install -g fg-probe@latest --min-release-age=1",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "latest+3",
+  "args": "install -g fg-probe@latest --min-release-age=3",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "latest+5",
+  "args": "install -g fg-probe@latest --min-release-age=5",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "latest+30",
+  "args": "install -g fg-probe@latest --min-release-age=30",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "wide+3",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=3",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "wide+7",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "wide+30",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=30",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "10.9.9",
+  "kind": "global",
+  "control": "first+1",
+  "args": "-g install --min-release-age=1 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "latest",
+  "args": "install -g fg-probe@latest",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "latest+7",
+  "args": "install -g fg-probe@latest --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "latest+2",
+  "args": "install -g fg-probe@latest --min-release-age=2",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "major",
+  "args": "install -g fg-probe@1",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "major+7",
+  "args": "install -g fg-probe@1 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "range+7",
+  "args": "install -g fg-probe@^1.0.0 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "exact",
+  "args": "install -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "range",
+  "args": "install -g fg-probe@>=1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "latest+1",
+  "args": "install -g fg-probe@latest --min-release-age=1",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "latest+3",
+  "args": "install -g fg-probe@latest --min-release-age=3",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "latest+5",
+  "args": "install -g fg-probe@latest --min-release-age=5",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "latest+30",
+  "args": "install -g fg-probe@latest --min-release-age=30",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "wide+3",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=3",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "wide+7",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "wide+30",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=30",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.10.0",
+  "kind": "global",
+  "control": "first+1",
+  "args": "-g install --min-release-age=1 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.13.0",
+  "kind": "global",
+  "control": "latest",
+  "args": "install -g fg-probe@latest",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.13.0",
+  "kind": "global",
+  "control": "latest+7",
+  "args": "install -g fg-probe@latest --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.13.0",
+  "kind": "global",
+  "control": "latest+2",
+  "args": "install -g fg-probe@latest --min-release-age=2",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.13.0",
+  "kind": "global",
+  "control": "major",
+  "args": "install -g fg-probe@1",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.13.0",
+  "kind": "global",
+  "control": "major+7",
+  "args": "install -g fg-probe@1 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.13.0",
+  "kind": "global",
+  "control": "range+7",
+  "args": "install -g fg-probe@^1.0.0 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.13.0",
+  "kind": "global",
+  "control": "exact",
+  "args": "install -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.13.0",
+  "kind": "global",
+  "control": "range",
+  "args": "install -g fg-probe@>=1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.13.0",
+  "kind": "global",
+  "control": "latest+1",
+  "args": "install -g fg-probe@latest --min-release-age=1",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.13.0",
+  "kind": "global",
+  "control": "latest+3",
+  "args": "install -g fg-probe@latest --min-release-age=3",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.13.0",
+  "kind": "global",
+  "control": "latest+5",
+  "args": "install -g fg-probe@latest --min-release-age=5",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.13.0",
+  "kind": "global",
+  "control": "latest+30",
+  "args": "install -g fg-probe@latest --min-release-age=30",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.13.0",
+  "kind": "global",
+  "control": "wide+3",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=3",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.13.0",
+  "kind": "global",
+  "control": "wide+7",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.13.0",
+  "kind": "global",
+  "control": "wide+30",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=30",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.13.0",
+  "kind": "global",
+  "control": "first+1",
+  "args": "-g install --min-release-age=1 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.19.1",
+  "kind": "global",
+  "control": "latest",
+  "args": "install -g fg-probe@latest",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.19.1",
+  "kind": "global",
+  "control": "latest+7",
+  "args": "install -g fg-probe@latest --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.19.1",
+  "kind": "global",
+  "control": "latest+2",
+  "args": "install -g fg-probe@latest --min-release-age=2",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.19.1",
+  "kind": "global",
+  "control": "major",
+  "args": "install -g fg-probe@1",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.19.1",
+  "kind": "global",
+  "control": "major+7",
+  "args": "install -g fg-probe@1 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.19.1",
+  "kind": "global",
+  "control": "range+7",
+  "args": "install -g fg-probe@^1.0.0 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.19.1",
+  "kind": "global",
+  "control": "exact",
+  "args": "install -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.19.1",
+  "kind": "global",
+  "control": "range",
+  "args": "install -g fg-probe@>=1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.19.1",
+  "kind": "global",
+  "control": "latest+1",
+  "args": "install -g fg-probe@latest --min-release-age=1",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.19.1",
+  "kind": "global",
+  "control": "latest+3",
+  "args": "install -g fg-probe@latest --min-release-age=3",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.19.1",
+  "kind": "global",
+  "control": "latest+5",
+  "args": "install -g fg-probe@latest --min-release-age=5",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.19.1",
+  "kind": "global",
+  "control": "latest+30",
+  "args": "install -g fg-probe@latest --min-release-age=30",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.19.1",
+  "kind": "global",
+  "control": "wide+3",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=3",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.19.1",
+  "kind": "global",
+  "control": "wide+7",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.19.1",
+  "kind": "global",
+  "control": "wide+30",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=30",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.19.1",
+  "kind": "global",
+  "control": "first+1",
+  "args": "-g install --min-release-age=1 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.20.0",
+  "kind": "global",
+  "control": "latest",
+  "args": "install -g fg-probe@latest",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.20.0",
+  "kind": "global",
+  "control": "latest+7",
+  "args": "install -g fg-probe@latest --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.20.0",
+  "kind": "global",
+  "control": "latest+2",
+  "args": "install -g fg-probe@latest --min-release-age=2",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.20.0",
+  "kind": "global",
+  "control": "major",
+  "args": "install -g fg-probe@1",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.20.0",
+  "kind": "global",
+  "control": "major+7",
+  "args": "install -g fg-probe@1 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.20.0",
+  "kind": "global",
+  "control": "range+7",
+  "args": "install -g fg-probe@^1.0.0 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.20.0",
+  "kind": "global",
+  "control": "exact",
+  "args": "install -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.20.0",
+  "kind": "global",
+  "control": "range",
+  "args": "install -g fg-probe@>=1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.20.0",
+  "kind": "global",
+  "control": "latest+1",
+  "args": "install -g fg-probe@latest --min-release-age=1",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.20.0",
+  "kind": "global",
+  "control": "latest+3",
+  "args": "install -g fg-probe@latest --min-release-age=3",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.20.0",
+  "kind": "global",
+  "control": "latest+5",
+  "args": "install -g fg-probe@latest --min-release-age=5",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.20.0",
+  "kind": "global",
+  "control": "latest+30",
+  "args": "install -g fg-probe@latest --min-release-age=30",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.20.0",
+  "kind": "global",
+  "control": "wide+3",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=3",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.20.0",
+  "kind": "global",
+  "control": "wide+7",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.20.0",
+  "kind": "global",
+  "control": "wide+30",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=30",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.20.0",
+  "kind": "global",
+  "control": "first+1",
+  "args": "-g install --min-release-age=1 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "latest",
+  "args": "install -g fg-probe@latest",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "latest+7",
+  "args": "install -g fg-probe@latest --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "latest+2",
+  "args": "install -g fg-probe@latest --min-release-age=2",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "major",
+  "args": "install -g fg-probe@1",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "major+7",
+  "args": "install -g fg-probe@1 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "range+7",
+  "args": "install -g fg-probe@^1.0.0 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "exact",
+  "args": "install -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "range",
+  "args": "install -g fg-probe@>=1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "latest+1",
+  "args": "install -g fg-probe@latest --min-release-age=1",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "latest+3",
+  "args": "install -g fg-probe@latest --min-release-age=3",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "latest+5",
+  "args": "install -g fg-probe@latest --min-release-age=5",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "latest+30",
+  "args": "install -g fg-probe@latest --min-release-age=30",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "wide+3",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=3",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "wide+7",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "wide+30",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=30",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "11.21.3",
+  "kind": "global",
+  "control": "first+1",
+  "args": "-g install --min-release-age=1 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "latest",
+  "args": "install -g fg-probe@latest",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "latest+7",
+  "args": "install -g fg-probe@latest --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "latest+2",
+  "args": "install -g fg-probe@latest --min-release-age=2",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "major",
+  "args": "install -g fg-probe@1",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "major+7",
+  "args": "install -g fg-probe@1 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "range+7",
+  "args": "install -g fg-probe@^1.0.0 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "exact",
+  "args": "install -g fg-probe@1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "range",
+  "args": "install -g fg-probe@>=1.0.0",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@2.0.0"
+  ],
+  "ran": null,
+  "outcome": "IGNORED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "latest+1",
+  "args": "install -g fg-probe@latest --min-release-age=1",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "latest+3",
+  "args": "install -g fg-probe@latest --min-release-age=3",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "latest+5",
+  "args": "install -g fg-probe@latest --min-release-age=5",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "latest+30",
+  "args": "install -g fg-probe@latest --min-release-age=30",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "wide+3",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=3",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "wide+7",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=7",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "wide+30",
+  "args": "install -g fg-probe@>=1.0.0 --min-release-age=30",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.0.0"
+  ],
+  "ran": null,
+  "outcome": "OBEYED"
+ },
+ {
+  "group": "fix",
+  "tool": "npm",
+  "version": "12.2.3",
+  "kind": "global",
+  "control": "first+1",
+  "args": "-g install --min-release-age=1 fg-probe",
+  "exit": 0,
+  "fetched": [
+   "fg-probe@1.5.0"
+  ],
+  "ran": null,
+  "outcome": "DEFAULT"
+ }
+]

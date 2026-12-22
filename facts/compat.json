@@ -1,0 +1,7106 @@
+{
+ "platforms": [
+  "win32",
+  "linux"
+ ],
+ "rows": [
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "install fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "matrix",
+   "kind": "global",
+   "control": "none",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "matrix",
+   "kind": "global",
+   "control": "npm",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "matrix",
+   "kind": "global",
+   "control": "pnpm",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "matrix",
+   "kind": "global",
+   "control": "yarn",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "matrix",
+   "kind": "global",
+   "control": "bun",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "exact",
+   "kind": "global",
+   "control": "none",
+   "command": "install -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "matrix",
+   "kind": "run",
+   "control": "none",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "matrix",
+   "kind": "run",
+   "control": "npm",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "matrix",
+   "kind": "run",
+   "control": "pnpm",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "matrix",
+   "kind": "run",
+   "control": "yarn",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "matrix",
+   "kind": "run",
+   "control": "bun",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "exact",
+   "kind": "run",
+   "control": "none",
+   "command": "npx --yes fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "install fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "matrix",
+   "kind": "global",
+   "control": "none",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "matrix",
+   "kind": "global",
+   "control": "npm",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "matrix",
+   "kind": "global",
+   "control": "pnpm",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "matrix",
+   "kind": "global",
+   "control": "yarn",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "matrix",
+   "kind": "global",
+   "control": "bun",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "exact",
+   "kind": "global",
+   "control": "none",
+   "command": "install -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "matrix",
+   "kind": "run",
+   "control": "none",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "matrix",
+   "kind": "run",
+   "control": "npm",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "matrix",
+   "kind": "run",
+   "control": "pnpm",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "matrix",
+   "kind": "run",
+   "control": "yarn",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "matrix",
+   "kind": "run",
+   "control": "bun",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "exact",
+   "kind": "run",
+   "control": "none",
+   "command": "npx --yes fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "install fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "none",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "npm",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "pnpm",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "yarn",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "bun",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "exact",
+   "kind": "global",
+   "control": "none",
+   "command": "install -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "none",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "npm",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "pnpm",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "yarn",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "bun",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "exact",
+   "kind": "run",
+   "control": "none",
+   "command": "npx --yes fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "install fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "none",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "npm",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "pnpm",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "yarn",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "bun",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "exact",
+   "kind": "global",
+   "control": "none",
+   "command": "install -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "none",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "npm",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "pnpm",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "yarn",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "bun",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "exact",
+   "kind": "run",
+   "control": "none",
+   "command": "npx --yes fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "install fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "matrix",
+   "kind": "global",
+   "control": "none",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "matrix",
+   "kind": "global",
+   "control": "npm",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "matrix",
+   "kind": "global",
+   "control": "pnpm",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "matrix",
+   "kind": "global",
+   "control": "yarn",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "matrix",
+   "kind": "global",
+   "control": "bun",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "exact",
+   "kind": "global",
+   "control": "none",
+   "command": "install -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "matrix",
+   "kind": "run",
+   "control": "none",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "matrix",
+   "kind": "run",
+   "control": "npm",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "matrix",
+   "kind": "run",
+   "control": "pnpm",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "matrix",
+   "kind": "run",
+   "control": "yarn",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "matrix",
+   "kind": "run",
+   "control": "bun",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "exact",
+   "kind": "run",
+   "control": "none",
+   "command": "npx --yes fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "install fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "matrix",
+   "kind": "global",
+   "control": "none",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "matrix",
+   "kind": "global",
+   "control": "npm",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "matrix",
+   "kind": "global",
+   "control": "pnpm",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "matrix",
+   "kind": "global",
+   "control": "yarn",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "matrix",
+   "kind": "global",
+   "control": "bun",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "exact",
+   "kind": "global",
+   "control": "none",
+   "command": "install -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "matrix",
+   "kind": "run",
+   "control": "none",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "matrix",
+   "kind": "run",
+   "control": "npm",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "matrix",
+   "kind": "run",
+   "control": "pnpm",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "matrix",
+   "kind": "run",
+   "control": "yarn",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "matrix",
+   "kind": "run",
+   "control": "bun",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "exact",
+   "kind": "run",
+   "control": "none",
+   "command": "npx --yes fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "matrix",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "matrix",
+   "kind": "global",
+   "control": "npm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "matrix",
+   "kind": "global",
+   "control": "pnpm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "matrix",
+   "kind": "global",
+   "control": "yarn",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "matrix",
+   "kind": "global",
+   "control": "bun",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "exact",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "matrix",
+   "kind": "run",
+   "control": "none",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "matrix",
+   "kind": "run",
+   "control": "npm",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "matrix",
+   "kind": "run",
+   "control": "pnpm",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "matrix",
+   "kind": "run",
+   "control": "yarn",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "matrix",
+   "kind": "run",
+   "control": "bun",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "exact",
+   "kind": "run",
+   "control": "none",
+   "command": "dlx fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "matrix",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "matrix",
+   "kind": "global",
+   "control": "npm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "matrix",
+   "kind": "global",
+   "control": "pnpm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "matrix",
+   "kind": "global",
+   "control": "yarn",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "matrix",
+   "kind": "global",
+   "control": "bun",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "exact",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "matrix",
+   "kind": "run",
+   "control": "none",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "matrix",
+   "kind": "run",
+   "control": "npm",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "matrix",
+   "kind": "run",
+   "control": "pnpm",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "matrix",
+   "kind": "run",
+   "control": "yarn",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "matrix",
+   "kind": "run",
+   "control": "bun",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "exact",
+   "kind": "run",
+   "control": "none",
+   "command": "dlx fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "matrix",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "matrix",
+   "kind": "global",
+   "control": "npm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "matrix",
+   "kind": "global",
+   "control": "pnpm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "matrix",
+   "kind": "global",
+   "control": "yarn",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "matrix",
+   "kind": "global",
+   "control": "bun",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "exact",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "matrix",
+   "kind": "run",
+   "control": "none",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "matrix",
+   "kind": "run",
+   "control": "npm",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "matrix",
+   "kind": "run",
+   "control": "pnpm",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "matrix",
+   "kind": "run",
+   "control": "yarn",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "matrix",
+   "kind": "run",
+   "control": "bun",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "exact",
+   "kind": "run",
+   "control": "none",
+   "command": "dlx fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "matrix",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "matrix",
+   "kind": "global",
+   "control": "npm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "matrix",
+   "kind": "global",
+   "control": "pnpm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "matrix",
+   "kind": "global",
+   "control": "yarn",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "matrix",
+   "kind": "global",
+   "control": "bun",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "exact",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "matrix",
+   "kind": "run",
+   "control": "none",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "matrix",
+   "kind": "run",
+   "control": "npm",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "matrix",
+   "kind": "run",
+   "control": "pnpm",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "matrix",
+   "kind": "run",
+   "control": "yarn",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "matrix",
+   "kind": "run",
+   "control": "bun",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "exact",
+   "kind": "run",
+   "control": "none",
+   "command": "dlx fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "npm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "pnpm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "yarn",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "bun",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "exact",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "none",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "npm",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "pnpm",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "yarn",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "bun",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "exact",
+   "kind": "run",
+   "control": "none",
+   "command": "dlx fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "matrix",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "matrix",
+   "kind": "global",
+   "control": "npm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "matrix",
+   "kind": "global",
+   "control": "pnpm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "matrix",
+   "kind": "global",
+   "control": "yarn",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "matrix",
+   "kind": "global",
+   "control": "bun",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "exact",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "matrix",
+   "kind": "run",
+   "control": "none",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "matrix",
+   "kind": "run",
+   "control": "npm",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "matrix",
+   "kind": "run",
+   "control": "pnpm",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "matrix",
+   "kind": "run",
+   "control": "yarn",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "matrix",
+   "kind": "run",
+   "control": "bun",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "exact",
+   "kind": "run",
+   "control": "none",
+   "command": "dlx fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "yarn",
+   "version": "1.22.22",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "1.22.22",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "1.22.22",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "1.22.22",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "1.22.22",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "1.22.22",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "yarn",
+   "version": "1.22.22",
+   "group": "matrix",
+   "kind": "global",
+   "control": "none",
+   "command": "global add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "1.22.22",
+   "group": "matrix",
+   "kind": "global",
+   "control": "npm",
+   "command": "global add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "1.22.22",
+   "group": "matrix",
+   "kind": "global",
+   "control": "pnpm",
+   "command": "global add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "1.22.22",
+   "group": "matrix",
+   "kind": "global",
+   "control": "yarn",
+   "command": "global add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "1.22.22",
+   "group": "matrix",
+   "kind": "global",
+   "control": "bun",
+   "command": "global add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "1.22.22",
+   "group": "exact",
+   "kind": "global",
+   "control": "none",
+   "command": "global add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.9.4",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.9.4",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.9.4",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.9.4",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "REFUSED",
+    "linux": "REFUSED"
+   },
+   "outcome": "REFUSED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.9.4",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.9.4",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.9.4",
+   "group": "matrix",
+   "kind": "run",
+   "control": "none",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.9.4",
+   "group": "matrix",
+   "kind": "run",
+   "control": "npm",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.9.4",
+   "group": "matrix",
+   "kind": "run",
+   "control": "pnpm",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.9.4",
+   "group": "matrix",
+   "kind": "run",
+   "control": "yarn",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "REFUSED",
+    "linux": "REFUSED"
+   },
+   "outcome": "REFUSED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.9.4",
+   "group": "matrix",
+   "kind": "run",
+   "control": "bun",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.9.4",
+   "group": "exact",
+   "kind": "run",
+   "control": "none",
+   "command": "dlx fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.12.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.12.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.12.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.12.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.12.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.12.0",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.12.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "none",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.12.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "npm",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.12.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "pnpm",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.12.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "yarn",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.12.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "bun",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.12.0",
+   "group": "exact",
+   "kind": "run",
+   "control": "none",
+   "command": "dlx fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.19.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.19.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.19.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.19.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.19.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.19.0",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.19.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "none",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.19.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "npm",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.19.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "pnpm",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.19.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "yarn",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.19.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "bun",
+   "command": "dlx fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.19.0",
+   "group": "exact",
+   "kind": "run",
+   "control": "none",
+   "command": "dlx fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "matrix",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "matrix",
+   "kind": "global",
+   "control": "npm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "matrix",
+   "kind": "global",
+   "control": "pnpm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "matrix",
+   "kind": "global",
+   "control": "yarn",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "matrix",
+   "kind": "global",
+   "control": "bun",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "exact",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "matrix",
+   "kind": "run",
+   "control": "none",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "matrix",
+   "kind": "run",
+   "control": "npm",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "matrix",
+   "kind": "run",
+   "control": "pnpm",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "matrix",
+   "kind": "run",
+   "control": "yarn",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "matrix",
+   "kind": "run",
+   "control": "bun",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "exact",
+   "kind": "run",
+   "control": "none",
+   "command": "x fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "matrix",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "matrix",
+   "kind": "global",
+   "control": "npm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "matrix",
+   "kind": "global",
+   "control": "pnpm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "matrix",
+   "kind": "global",
+   "control": "yarn",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "matrix",
+   "kind": "global",
+   "control": "bun",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "exact",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "matrix",
+   "kind": "run",
+   "control": "none",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "matrix",
+   "kind": "run",
+   "control": "npm",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "matrix",
+   "kind": "run",
+   "control": "pnpm",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "matrix",
+   "kind": "run",
+   "control": "yarn",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "matrix",
+   "kind": "run",
+   "control": "bun",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "exact",
+   "kind": "run",
+   "control": "none",
+   "command": "x fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "matrix",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "matrix",
+   "kind": "global",
+   "control": "npm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "matrix",
+   "kind": "global",
+   "control": "pnpm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "matrix",
+   "kind": "global",
+   "control": "yarn",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "matrix",
+   "kind": "global",
+   "control": "bun",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "exact",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "matrix",
+   "kind": "run",
+   "control": "none",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "matrix",
+   "kind": "run",
+   "control": "npm",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "matrix",
+   "kind": "run",
+   "control": "pnpm",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "matrix",
+   "kind": "run",
+   "control": "yarn",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "matrix",
+   "kind": "run",
+   "control": "bun",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "exact",
+   "kind": "run",
+   "control": "none",
+   "command": "x fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "yarn",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "matrix",
+   "kind": "local",
+   "control": "bun",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "exact",
+   "kind": "local",
+   "control": "none",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "npm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "pnpm",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "yarn",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "matrix",
+   "kind": "global",
+   "control": "bun",
+   "command": "add -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "exact",
+   "kind": "global",
+   "control": "none",
+   "command": "add -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "none",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "npm",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "pnpm",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "yarn",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "matrix",
+   "kind": "run",
+   "control": "bun",
+   "command": "x fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "exact",
+   "kind": "run",
+   "control": "none",
+   "command": "x fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "unit",
+   "kind": "local",
+   "control": "0.02",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "flag",
+   "kind": "global",
+   "control": "flag",
+   "command": "install -g --min-release-age=7 fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "flag",
+   "kind": "run",
+   "control": "flag",
+   "command": "npx --yes --min-release-age=7 fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "env",
+   "kind": "global",
+   "control": "env",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "env",
+   "kind": "run",
+   "control": "env",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "9.6.7",
+   "group": "exempt-parent",
+   "kind": "local",
+   "control": "npm",
+   "command": "install fg-parent",
+   "on": {
+    "win32": "MANY",
+    "linux": "MANY"
+   },
+   "outcome": "MANY"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "unit",
+   "kind": "local",
+   "control": "0.02",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "flag",
+   "kind": "global",
+   "control": "flag",
+   "command": "install -g --min-release-age=7 fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "flag",
+   "kind": "run",
+   "control": "flag",
+   "command": "npx --yes --min-release-age=7 fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "env",
+   "kind": "global",
+   "control": "env",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "env",
+   "kind": "run",
+   "control": "env",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "exempt-parent",
+   "kind": "local",
+   "control": "npm",
+   "command": "install fg-parent",
+   "on": {
+    "win32": "MANY",
+    "linux": "MANY"
+   },
+   "outcome": "MANY"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "unit",
+   "kind": "local",
+   "control": "0.02",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "flag",
+   "kind": "global",
+   "control": "flag",
+   "command": "install -g --min-release-age=7 fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "flag",
+   "kind": "run",
+   "control": "flag",
+   "command": "npx --yes --min-release-age=7 fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "env",
+   "kind": "global",
+   "control": "env",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "env",
+   "kind": "run",
+   "control": "env",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.9.0",
+   "group": "exempt-parent",
+   "kind": "local",
+   "control": "npm",
+   "command": "install fg-parent",
+   "on": {
+    "win32": "MANY",
+    "linux": "MANY"
+   },
+   "outcome": "MANY"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "unit",
+   "kind": "local",
+   "control": "0.02",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "flag",
+   "kind": "global",
+   "control": "flag",
+   "command": "install -g --min-release-age=7 fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "flag",
+   "kind": "run",
+   "control": "flag",
+   "command": "npx --yes --min-release-age=7 fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "env",
+   "kind": "global",
+   "control": "env",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "env",
+   "kind": "run",
+   "control": "env",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "exempt-parent",
+   "kind": "local",
+   "control": "npm",
+   "command": "install fg-parent",
+   "on": {
+    "win32": "MANY",
+    "linux": "MANY"
+   },
+   "outcome": "MANY"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "unit",
+   "kind": "local",
+   "control": "0.02",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "flag",
+   "kind": "global",
+   "control": "flag",
+   "command": "install -g --min-release-age=7 fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "flag",
+   "kind": "run",
+   "control": "flag",
+   "command": "npx --yes --min-release-age=7 fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "env",
+   "kind": "global",
+   "control": "env",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "env",
+   "kind": "run",
+   "control": "env",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "exempt-parent",
+   "kind": "local",
+   "control": "npm",
+   "command": "install fg-parent",
+   "on": {
+    "win32": "REFUSED",
+    "linux": "REFUSED"
+   },
+   "outcome": "REFUSED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "unit",
+   "kind": "local",
+   "control": "0.02",
+   "command": "install fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "flag",
+   "kind": "global",
+   "control": "flag",
+   "command": "install -g --min-release-age=7 fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "flag",
+   "kind": "run",
+   "control": "flag",
+   "command": "npx --yes --min-release-age=7 fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "env",
+   "kind": "global",
+   "control": "env",
+   "command": "install -g fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "env",
+   "kind": "run",
+   "control": "env",
+   "command": "npx --yes fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "exempt-parent",
+   "kind": "local",
+   "control": "npm",
+   "command": "install fg-parent",
+   "on": {
+    "win32": "REFUSED",
+    "linux": "REFUSED"
+   },
+   "outcome": "REFUSED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "unit",
+   "kind": "local",
+   "control": "7",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "exempt",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "exempt-parent",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-parent",
+   "on": {
+    "win32": "MANY",
+    "linux": "MANY"
+   },
+   "outcome": "MANY"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "both-files",
+   "kind": "local",
+   "control": "pnpm+npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "npmrc-only",
+   "kind": "install",
+   "control": "npm",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "flag",
+   "kind": "global",
+   "control": "flag",
+   "command": "add -g --config.minimumReleaseAge=10080 fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "flag",
+   "kind": "run",
+   "control": "flag",
+   "command": "--config.minimumReleaseAge=10080 dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "unit",
+   "kind": "local",
+   "control": "7",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "exempt",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "exempt-parent",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-parent",
+   "on": {
+    "win32": "MANY",
+    "linux": "MANY"
+   },
+   "outcome": "MANY"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "both-files",
+   "kind": "local",
+   "control": "pnpm+npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "npmrc-only",
+   "kind": "install",
+   "control": "npm",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "flag",
+   "kind": "global",
+   "control": "flag",
+   "command": "add -g --config.minimumReleaseAge=10080 fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "flag",
+   "kind": "run",
+   "control": "flag",
+   "command": "--config.minimumReleaseAge=10080 dlx fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "unit",
+   "kind": "local",
+   "control": "7",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "exempt",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "exempt-parent",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-parent",
+   "on": {
+    "win32": "FAILED_AFTER_FETCH",
+    "linux": "FAILED_AFTER_FETCH"
+   },
+   "outcome": "FAILED_AFTER_FETCH"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "both-files",
+   "kind": "local",
+   "control": "pnpm+npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "npmrc-only",
+   "kind": "install",
+   "control": "npm",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "flag",
+   "kind": "global",
+   "control": "flag",
+   "command": "add -g --config.minimumReleaseAge=10080 fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "flag",
+   "kind": "run",
+   "control": "flag",
+   "command": "--config.minimumReleaseAge=10080 dlx fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "unit",
+   "kind": "local",
+   "control": "7",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "exempt",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "exempt-parent",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-parent",
+   "on": {
+    "win32": "FAILED_AFTER_FETCH",
+    "linux": "FAILED_AFTER_FETCH"
+   },
+   "outcome": "FAILED_AFTER_FETCH"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "both-files",
+   "kind": "local",
+   "control": "pnpm+npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "npmrc-only",
+   "kind": "install",
+   "control": "npm",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "flag",
+   "kind": "global",
+   "control": "flag",
+   "command": "add -g --config.minimumReleaseAge=10080 fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "flag",
+   "kind": "run",
+   "control": "flag",
+   "command": "--config.minimumReleaseAge=10080 dlx fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "unit",
+   "kind": "local",
+   "control": "7",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "exempt",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "exempt-parent",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-parent",
+   "on": {
+    "win32": "FAILED_AFTER_FETCH",
+    "linux": "FAILED_AFTER_FETCH"
+   },
+   "outcome": "FAILED_AFTER_FETCH"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "both-files",
+   "kind": "local",
+   "control": "pnpm+npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "npmrc-only",
+   "kind": "install",
+   "control": "npm",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "flag",
+   "kind": "global",
+   "control": "flag",
+   "command": "add -g --config.minimumReleaseAge=10080 fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "flag",
+   "kind": "run",
+   "control": "flag",
+   "command": "--config.minimumReleaseAge=10080 dlx fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "unit",
+   "kind": "local",
+   "control": "7",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "exempt",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "exempt-parent",
+   "kind": "local",
+   "control": "pnpm",
+   "command": "add fg-parent",
+   "on": {
+    "win32": "FAILED_AFTER_FETCH",
+    "linux": "FAILED_AFTER_FETCH"
+   },
+   "outcome": "FAILED_AFTER_FETCH"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "both-files",
+   "kind": "local",
+   "control": "pnpm+npm",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "npmrc-only",
+   "kind": "install",
+   "control": "npm",
+   "command": "add fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "flag",
+   "kind": "global",
+   "control": "flag",
+   "command": "add -g --config.minimumReleaseAge=10080 fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "flag",
+   "kind": "run",
+   "control": "flag",
+   "command": "--config.minimumReleaseAge=10080 dlx fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.9.4",
+   "group": "unit",
+   "kind": "local",
+   "control": "7d",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "REFUSED",
+    "linux": "REFUSED"
+   },
+   "outcome": "REFUSED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.9.4",
+   "group": "unit",
+   "kind": "local",
+   "control": "7",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "REFUSED",
+    "linux": "REFUSED"
+   },
+   "outcome": "REFUSED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.12.0",
+   "group": "unit",
+   "kind": "local",
+   "control": "7d",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.12.0",
+   "group": "unit",
+   "kind": "local",
+   "control": "7",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.19.0",
+   "group": "unit",
+   "kind": "local",
+   "control": "7d",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.19.0",
+   "group": "unit",
+   "kind": "local",
+   "control": "7",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "unit",
+   "kind": "local",
+   "control": "7",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "unit",
+   "kind": "local",
+   "control": "7",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "unit",
+   "kind": "local",
+   "control": "7",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "unit",
+   "kind": "local",
+   "control": "7",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "9.15.9",
+   "group": "npmrc-key",
+   "kind": "local",
+   "control": "minimum-release-age",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.15.1",
+   "group": "npmrc-key",
+   "kind": "local",
+   "control": "minimum-release-age",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "group": "npmrc-key",
+   "kind": "local",
+   "control": "minimum-release-age",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.28.10",
+   "group": "npmrc-key",
+   "kind": "local",
+   "control": "minimum-release-age",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.17.0",
+   "group": "npmrc-key",
+   "kind": "local",
+   "control": "minimum-release-age",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "group": "npmrc-key",
+   "kind": "local",
+   "control": "minimum-release-age",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "bun",
+   "version": "1.2.22",
+   "group": "npmrc-key",
+   "kind": "local",
+   "control": "minimum-release-age",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.3.3",
+   "group": "npmrc-key",
+   "kind": "local",
+   "control": "minimum-release-age",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.4.5",
+   "group": "npmrc-key",
+   "kind": "local",
+   "control": "minimum-release-age",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "group": "npmrc-key",
+   "kind": "local",
+   "control": "minimum-release-age",
+   "command": "add fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest",
+   "command": "install -g fg-probe@latest",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+7",
+   "command": "install -g fg-probe@latest --min-release-age=7",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+2",
+   "command": "install -g fg-probe@latest --min-release-age=2",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "fix",
+   "kind": "global",
+   "control": "major",
+   "command": "install -g fg-probe@1",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "fix",
+   "kind": "global",
+   "control": "major+7",
+   "command": "install -g fg-probe@1 --min-release-age=7",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "fix",
+   "kind": "global",
+   "control": "range+7",
+   "command": "install -g fg-probe@^1.0.0 --min-release-age=7",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "fix",
+   "kind": "global",
+   "control": "exact",
+   "command": "install -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "fix",
+   "kind": "global",
+   "control": "range",
+   "command": "install -g fg-probe@>=1.0.0",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+1",
+   "command": "install -g fg-probe@latest --min-release-age=1",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+3",
+   "command": "install -g fg-probe@latest --min-release-age=3",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+5",
+   "command": "install -g fg-probe@latest --min-release-age=5",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+30",
+   "command": "install -g fg-probe@latest --min-release-age=30",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+3",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=3",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+7",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=7",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+30",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=30",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.9",
+   "group": "fix",
+   "kind": "global",
+   "control": "first+1",
+   "command": "-g install --min-release-age=1 fg-probe",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest",
+   "command": "install -g fg-probe@latest",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+7",
+   "command": "install -g fg-probe@latest --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+2",
+   "command": "install -g fg-probe@latest --min-release-age=2",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "major",
+   "command": "install -g fg-probe@1",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "major+7",
+   "command": "install -g fg-probe@1 --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "range+7",
+   "command": "install -g fg-probe@^1.0.0 --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "exact",
+   "command": "install -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "range",
+   "command": "install -g fg-probe@>=1.0.0",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+1",
+   "command": "install -g fg-probe@latest --min-release-age=1",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+3",
+   "command": "install -g fg-probe@latest --min-release-age=3",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+5",
+   "command": "install -g fg-probe@latest --min-release-age=5",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+30",
+   "command": "install -g fg-probe@latest --min-release-age=30",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+3",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=3",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+7",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+30",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=30",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.10.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "first+1",
+   "command": "-g install --min-release-age=1 fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.13.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest",
+   "command": "install -g fg-probe@latest",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.13.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+7",
+   "command": "install -g fg-probe@latest --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.13.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+2",
+   "command": "install -g fg-probe@latest --min-release-age=2",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.13.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "major",
+   "command": "install -g fg-probe@1",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.13.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "major+7",
+   "command": "install -g fg-probe@1 --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.13.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "range+7",
+   "command": "install -g fg-probe@^1.0.0 --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.13.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "exact",
+   "command": "install -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.13.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "range",
+   "command": "install -g fg-probe@>=1.0.0",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.13.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+1",
+   "command": "install -g fg-probe@latest --min-release-age=1",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.13.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+3",
+   "command": "install -g fg-probe@latest --min-release-age=3",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.13.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+5",
+   "command": "install -g fg-probe@latest --min-release-age=5",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.13.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+30",
+   "command": "install -g fg-probe@latest --min-release-age=30",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.13.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+3",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=3",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.13.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+7",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.13.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+30",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=30",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.13.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "first+1",
+   "command": "-g install --min-release-age=1 fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.19.1",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest",
+   "command": "install -g fg-probe@latest",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.19.1",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+7",
+   "command": "install -g fg-probe@latest --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.19.1",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+2",
+   "command": "install -g fg-probe@latest --min-release-age=2",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.19.1",
+   "group": "fix",
+   "kind": "global",
+   "control": "major",
+   "command": "install -g fg-probe@1",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.19.1",
+   "group": "fix",
+   "kind": "global",
+   "control": "major+7",
+   "command": "install -g fg-probe@1 --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.19.1",
+   "group": "fix",
+   "kind": "global",
+   "control": "range+7",
+   "command": "install -g fg-probe@^1.0.0 --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.19.1",
+   "group": "fix",
+   "kind": "global",
+   "control": "exact",
+   "command": "install -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.19.1",
+   "group": "fix",
+   "kind": "global",
+   "control": "range",
+   "command": "install -g fg-probe@>=1.0.0",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.19.1",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+1",
+   "command": "install -g fg-probe@latest --min-release-age=1",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.19.1",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+3",
+   "command": "install -g fg-probe@latest --min-release-age=3",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.19.1",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+5",
+   "command": "install -g fg-probe@latest --min-release-age=5",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.19.1",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+30",
+   "command": "install -g fg-probe@latest --min-release-age=30",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.19.1",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+3",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=3",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.19.1",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+7",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.19.1",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+30",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=30",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.19.1",
+   "group": "fix",
+   "kind": "global",
+   "control": "first+1",
+   "command": "-g install --min-release-age=1 fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.20.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest",
+   "command": "install -g fg-probe@latest",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.20.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+7",
+   "command": "install -g fg-probe@latest --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.20.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+2",
+   "command": "install -g fg-probe@latest --min-release-age=2",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.20.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "major",
+   "command": "install -g fg-probe@1",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.20.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "major+7",
+   "command": "install -g fg-probe@1 --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.20.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "range+7",
+   "command": "install -g fg-probe@^1.0.0 --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.20.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "exact",
+   "command": "install -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.20.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "range",
+   "command": "install -g fg-probe@>=1.0.0",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.20.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+1",
+   "command": "install -g fg-probe@latest --min-release-age=1",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.20.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+3",
+   "command": "install -g fg-probe@latest --min-release-age=3",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.20.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+5",
+   "command": "install -g fg-probe@latest --min-release-age=5",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.20.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+30",
+   "command": "install -g fg-probe@latest --min-release-age=30",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.20.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+3",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=3",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.20.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+7",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.20.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+30",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=30",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.20.0",
+   "group": "fix",
+   "kind": "global",
+   "control": "first+1",
+   "command": "-g install --min-release-age=1 fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest",
+   "command": "install -g fg-probe@latest",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+7",
+   "command": "install -g fg-probe@latest --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+2",
+   "command": "install -g fg-probe@latest --min-release-age=2",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "major",
+   "command": "install -g fg-probe@1",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "major+7",
+   "command": "install -g fg-probe@1 --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "range+7",
+   "command": "install -g fg-probe@^1.0.0 --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "exact",
+   "command": "install -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "range",
+   "command": "install -g fg-probe@>=1.0.0",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+1",
+   "command": "install -g fg-probe@latest --min-release-age=1",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+3",
+   "command": "install -g fg-probe@latest --min-release-age=3",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+5",
+   "command": "install -g fg-probe@latest --min-release-age=5",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+30",
+   "command": "install -g fg-probe@latest --min-release-age=30",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+3",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=3",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+7",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+30",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=30",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "first+1",
+   "command": "-g install --min-release-age=1 fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest",
+   "command": "install -g fg-probe@latest",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+7",
+   "command": "install -g fg-probe@latest --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+2",
+   "command": "install -g fg-probe@latest --min-release-age=2",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "major",
+   "command": "install -g fg-probe@1",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "major+7",
+   "command": "install -g fg-probe@1 --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "range+7",
+   "command": "install -g fg-probe@^1.0.0 --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "exact",
+   "command": "install -g fg-probe@1.0.0",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "range",
+   "command": "install -g fg-probe@>=1.0.0",
+   "on": {
+    "win32": "IGNORED",
+    "linux": "IGNORED"
+   },
+   "outcome": "IGNORED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+1",
+   "command": "install -g fg-probe@latest --min-release-age=1",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+3",
+   "command": "install -g fg-probe@latest --min-release-age=3",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+5",
+   "command": "install -g fg-probe@latest --min-release-age=5",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "latest+30",
+   "command": "install -g fg-probe@latest --min-release-age=30",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+3",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=3",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+7",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=7",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "wide+30",
+   "command": "install -g fg-probe@>=1.0.0 --min-release-age=30",
+   "on": {
+    "win32": "OBEYED",
+    "linux": "OBEYED"
+   },
+   "outcome": "OBEYED"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "group": "fix",
+   "kind": "global",
+   "control": "first+1",
+   "command": "-g install --min-release-age=1 fg-probe",
+   "on": {
+    "win32": "DEFAULT",
+    "linux": "DEFAULT"
+   },
+   "outcome": "DEFAULT"
+  }
+ ]
+}
