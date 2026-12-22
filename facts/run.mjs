@@ -48,7 +48,7 @@ function runCase(c, reg) {
     p.on('close', (exit, signal) => {
       clearTimeout(timer)
       const fetched = reg.fetched(c.id), ran = out.match(/ran (fg-\S+)/)?.[1].replace(/-c\d+@/, '@') ?? null
-      done({ ...c, id: undefined, files: undefined, args: c.args.join(' '), exit, signal: signal || undefined, fetched, ran, outcome: outcome(exit, fetched),
+      done({ ...c, id: undefined, files: undefined, args: c.args.join(' '), exit, signal: signal || undefined, fetched, ran, outcome: signal ? 'TIMED_OUT' : outcome(exit, fetched),
         tail: exit === 0 ? undefined : out.replaceAll(dir, '<dir>').replaceAll(url, '<registry>/').trim().slice(-700) })
     })
   })
@@ -66,6 +66,9 @@ const only = process.argv[2] && new RegExp(process.argv[2])
 await Promise.all(Array.from({ length: +(process.env.FACTS_JOBS || availableParallelism()) }, async () => {
   for (let c; (c = queue.shift());) if (!only || only.test(`${c.tool}@${c.version} ${c.group} ${c.kind} ${c.control}`)) results.push([all.indexOf(c), await runCase(c, reg)])
 }))
+// A stalled machine can freeze every case that is running. Those get one more try, alone, and are listed below.
+const slow = results.filter(([, r]) => r.outcome === 'TIMED_OUT')
+for (const entry of slow) { const c = { ...all[entry[0]] }; c.id = 'c9' + c.id.slice(1).padStart(4, '0'); entry[1] = { ...(await runCase(c, reg)), retried: true } }
 reg.close()
 for (const temp of win ? [join(process.env.LOCALAPPDATA, 'bun-temp')] : [tmpdir()]) {
   if (existsSync(temp)) for (const d of readdirSync(temp)) if (/^bunx-\d+-fg-(probe|child)(-c\d+)?@/.test(d)) rmSync(join(temp, d), { recursive: true, force: true, maxRetries: 5 })
@@ -77,3 +80,4 @@ mkdirSync(dirname(resolve(file)), { recursive: true })
 writeFileSync(file, JSON.stringify(rows.map((r) => ({ ...r })), null, 1) + '\n')
 const n = {}; for (const r of rows) n[r.outcome] = (n[r.outcome] || 0) + 1
 console.log(`${rows.length} cases on ${process.platform}`, n)
+for (const r of rows.filter((r) => r.retried)) console.log(`timed out once, then ${r.outcome}: ${r.tool} ${r.version} ${r.args}`)

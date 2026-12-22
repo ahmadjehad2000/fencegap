@@ -30,6 +30,8 @@ for (const [title, list] of [['What we assumed before testing', SPEC_FACTS], ['W
     f += `| ${c.text} | ${bad.map((b) => (b.length ? 'FALSE' : 'true')).join(' | ')} | ${why} |\n`
   }
 }
+const again = PLATFORMS.flatMap((p) => data[p].filter((r) => r.retried).map((r) => `- ${p}: ${r.tool} ${r.version}, \`${r.args}\``))
+if (again.length) f += `\n## Timed out once, passed when run alone\n\n${again.join('\n')}\n`
 writeFileSync(new URL('CLAIMS.md', import.meta.url), f)
 
 // The short table in the README: the newest version we tested of each tool.

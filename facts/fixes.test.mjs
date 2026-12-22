@@ -6,6 +6,9 @@ import { PLATFORMS, load } from './results.mjs'
 const old = (v) => v.startsWith('10.')
 const got = (r) => String(r.fetched)
 for (const p of PLATFORMS) {
+  test(`${p}: nothing hangs, even on a second try`, () => {
+    assert.deepEqual(load(p).filter((r) => r.outcome === 'TIMED_OUT').map((r) => `${r.version} ${r.args}`), [])
+  })
   const rows = load(p).filter((r) => r.group === 'fix')
   test(`${p}: without a fix, npm installs the one-hour-old version`, () => {
     const plain = rows.filter((r) => ['latest', 'range'].includes(r.control))
