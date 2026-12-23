@@ -9,15 +9,12 @@ permissions:
   contents: read
 jobs:
   install:
-    name: ${{ matrix.tools }} on ${{ matrix.os }}
+    name: ${{ matrix.tool }} on ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest]
-        tools: [npm, pnpm, yarn, bun]
-        include:
-          - os: macos-15-intel # one job, on Intel: Arm machines are often unavailable
-            tools: npm pnpm yarn bun
+        tool: [npm, pnpm, yarn, bun]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 20
     defaults:
@@ -32,13 +29,13 @@ jobs:
           node-version: 24
           package-manager-cache: false
       - run: npm run demo
-        if: startsWith(matrix.tools, 'npm')
-      - run: for t in $TOOLS; do node facts/tools.mjs "$t"; done
+        if: matrix.tool == 'npm'
+      - run: node facts/tools.mjs "$TOOL"
         env:
-          TOOLS: ${{ matrix.tools }}
-      - run: for t in $TOOLS; do FACTS_OUT="facts/results/parts/$(node -p process.platform)-$t.json" node facts/run.mjs "^$t@"; done
+          TOOL: ${{ matrix.tool }}
+      - run: FACTS_OUT="facts/results/parts/$(node -p process.platform)-$TOOL.json" node facts/run.mjs "^$TOOL@"
         env:
-          TOOLS: ${{ matrix.tools }}
+          TOOL: ${{ matrix.tool }}
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: facts-${{ matrix.os }}-${{ strategy.job-index }}

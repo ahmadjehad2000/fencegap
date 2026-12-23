@@ -13,7 +13,7 @@ Each case runs in its own folder with an empty cache and its own home directory.
 - [COMPAT.md](COMPAT.md): every tool, version and command we tested
 - [CLAIMS.md](CLAIMS.md): each claim, with a verdict per operating system
 
-Both are generated. The full run repeats every week, because package managers change often.
+Both are generated. Windows and Linux run again every week, because package managers change often. macOS is started by hand, because GitHub's Mac machines are often unavailable.
 
 ## What we found
 
