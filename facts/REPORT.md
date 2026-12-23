@@ -36,6 +36,18 @@ npm run facts:test    # check every claim
 
 On Linux, run it as a normal user. As root, Yarn 1 shares its cache between cases.
 
+## Where the stored results come from
+
+Each system ran the same 546 installs, and every outcome matches.
+
+| System | Machine |
+|---|---|
+| Windows | A Windows 11 PC, and GitHub's Windows runner |
+| Linux | A Docker container, and GitHub's Ubuntu runner |
+| macOS | GitHub's Intel macOS runner |
+
+One early run on GitHub's Windows machine froze four installs that were running side by side, after npm had finished them. It didn't happen in the next full run there, or in 240 repeats on the Windows PC, half of them with `--min-release-age`. A case that times out now gets one more try on its own and is listed in [CLAIMS.md](CLAIMS.md).
+
 ## Not tested
 
 - Private registries and corporate proxies

@@ -1,6 +1,6 @@
 // Installs each package manager version under .tools/<platform>, with install scripts off.
 import { execFile } from 'node:child_process'
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { join, resolve, dirname } from 'node:path'
 import { promisify } from 'node:util'
 import { BUNDLED_NPM, VERSIONS } from './versions.mjs'
@@ -31,7 +31,10 @@ async function install(name, version) {
   if (!existsSync(join(dir, 'done'))) {
     mkdirSync(dir, { recursive: true })
     writeFileSync(join(dir, 'package.json'), '{"private":true}')
-    await run(process.execPath, [npmCli(), 'install', '--ignore-scripts', '--no-audit', '--no-fund', '--save-exact', spec(name, version)], { cwd: dir, maxBuffer: 1e8 })
+    // Its own cache: parallel installs sharing one can collide on Windows.
+    const cache = join(dir, 'cache')
+    await run(process.execPath, [npmCli(), 'install', '--cache', cache, '--ignore-scripts', '--no-audit', '--no-fund', '--save-exact', spec(name, version)], { cwd: dir, maxBuffer: 1e8 })
+    rmSync(cache, { recursive: true, force: true, maxRetries: 5 })
     writeFileSync(join(dir, 'done'), '')
   }
   const { stdout } = await run(command(name, version).main[0], [...command(name, version).main.slice(1), '--version'], { cwd: dir })

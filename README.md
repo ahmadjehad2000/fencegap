@@ -46,7 +46,7 @@ Find the file that holds your cooldown, then read down.
 | `bunx` | ❌ ignored | ❌ ignored | ❌ ignored | ❌ ignored |
 | `bun add -g` | ❌ ignored | ❌ ignored | ❌ ignored | ❌ ignored |
 
-Tested with npm 12.2.3, pnpm 12.30.1, Yarn 4.19.0, Bun 1.5.0 on Windows and Linux.
+Tested with npm 12.2.3, pnpm 12.30.1, Yarn 4.19.0, Bun 1.5.0 on Windows, Linux and macOS.
 <!-- table:end -->
 
 **1 day only** means the tool dropped your setting and used its own built-in delay.
